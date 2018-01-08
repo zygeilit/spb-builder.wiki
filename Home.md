@@ -9,3 +9,6 @@ Webhooks
 
 Storybook
 > https://github.com/storybooks/storybook
+
+Jenkins Config
+> https://mohitgoyal.co/2017/02/27/configuring-ssh-authentication-between-github-and-jenkins/
