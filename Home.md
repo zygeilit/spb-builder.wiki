@@ -12,3 +12,6 @@ Storybook
 
 Jenkins Config
 > https://mohitgoyal.co/2017/02/27/configuring-ssh-authentication-between-github-and-jenkins/
+
+安装Gitlab
+> https://developer.ibm.com/code/2017/07/13/step-step-guide-running-gitlab-ce-docker/
